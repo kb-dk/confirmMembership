@@ -172,7 +172,6 @@ class ConfirmMembershipPlugin extends GenericPlugin {
 
     public function setPageHandler($hookName, $params) {
         $page = &$params[0];
-        error_log(print_r($params, true));
         if ($page === 'deleteusers') {
             $params[3] = new ConfirmMembershipPluginHandler();
             return true;
